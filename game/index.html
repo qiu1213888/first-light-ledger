@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Light Ledger — a dawn fishing day</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app">
+  <header id="topbar">
+    <div id="brand">
+      <h1>First Light Ledger</h1>
+      <p>a dawn fishing day on Mirror Lake</p>
+    </div>
+    <div id="dayclock">
+      <span id="clock-time">05:30</span>
+      <span id="clock-phase">First light</span>
+      <div id="clock-track"><div id="clock-fill"></div></div>
+    </div>
+    <div id="purse">
+      <span id="coins">◉ 40</span>
+      <span id="goal">goal ◉220</span>
+    </div>
+    <button id="mute-btn" type="button" title="Mute (M)">Sound on</button>
+  </header>
+
+  <section id="stage">
+    <div id="canvas-wrap">
+      <canvas id="lake" width="920" height="640"></canvas>
+      <div id="banner" hidden>
+        <h2 id="banner-title"></h2>
+        <p id="banner-text"></p>
+        <button id="banner-btn" type="button">Cast off</button>
+      </div>
+      <div id="catch-card" hidden>
+        <canvas id="catch-art" width="300" height="110"></canvas>
+        <h3 id="catch-name"></h3>
+        <p id="catch-detail"></p>
+      </div>
+      <p id="hint">Hold Space or the mouse to charge your cast.</p>
+    </div>
+
+    <aside id="ledger">
+      <section class="panel" id="spot-panel">
+        <h2>Where to stand</h2>
+        <div id="spot-list" class="choice-row"></div>
+        <p class="blurb" id="spot-blurb"></p>
+      </section>
+
+      <section class="panel" id="bait-panel">
+        <h2>Bait box</h2>
+        <div id="bait-list" class="choice-row"></div>
+        <p class="blurb" id="bait-blurb"></p>
+      </section>
+
+      <section class="panel" id="creel-panel">
+        <h2>Creel &amp; stall <span id="creel-total"></span></h2>
+        <ul id="creel-list"></ul>
+        <button id="sell-btn" type="button">Sell the creel (S)</button>
+        <div id="shop-list"></div>
+      </section>
+
+      <section class="panel" id="log-panel">
+        <h2>The day's ledger</h2>
+        <ul id="log-list"></ul>
+        <p id="log-summary"></p>
+      </section>
+    </aside>
+  </section>
+
+  <footer id="keys">
+    <span><b>Hold</b> Space / mouse — charge cast, then reel</span>
+    <span><b>Tap</b> at the <b>!</b> — set the hook</span>
+    <span><b>1–3</b> spot</span>
+    <span><b>Q W E</b> bait</span>
+    <span><b>S</b> sell</span>
+    <span><b>M</b> mute</span>
+    <span><b>R</b> new day</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
